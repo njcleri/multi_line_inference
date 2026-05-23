@@ -1,0 +1,275 @@
+# February 8, 2024
+#
+# Lines for Nikko's major Cloudy runs
+#
+N  4	765.147
+N  3	991.00
+C  3	977.02
+C  2	904.142
+C  2	1036.34
+C  2	1037.02
+S  4	1062.66
+H  1	1215.68
+N  5	1238.82
+N  5	1242.8
+Si 2	1264.74
+Si 2	1265.00
+C  2	1334.53
+C  2	1335.66
+C  2	1335.71
+Si 4	1393.75
+Si 4	1402.77
+O  4	1397.2
+O  4	1399.77
+O  4	1401.16
+O  4	1404.78
+S  4	1404.81
+S  4	1406.02
+O  4	1407.38
+S  4	1416.89
+N  4	1486.00
+Si 2	1533.43
+C  4	1548.19
+C  4	1550.78
+Ne 5	1574.76
+Ne 4	1601.61
+He 2	1640.00
+O  3	1660.81
+O  3	1666.15
+Al 2	1670.79
+S  3	1713.11
+S  3	1728.94
+N  3	1748.65
+N  3	1749.67
+N  3	1752.16
+N  3	1753.99
+Ne 3	1814.56
+Si 2	1816.93
+Al 3	1854.72
+Al 3	1862.79
+Si 3 	1882.71
+Si 3	1892.03
+C  3	1906.68
+C  3	1908.73
+N  2	2139.01
+N  2	2142.78
+C  3	2296.90
+O  3	2320.95
+C  2	2325.40
+C  2	2326.93
+C  2	2328.12
+O  2	2471.00
+Si 2	2334.41
+Si 2	2344.2
+Fe 2	2364.83
+Fe 2	2395.63
+Fe 2	2598.37
+Fe 2	2611.87
+Fe 2	2625.67
+Mg 2	2795.53
+Mg 2	2802.71
+Fe 4	2823.5
+Fe 4	2829.36
+Fe 4	2835.74
+Fe 4	3094.96
+Ne 5	3426.03
+O  2	3726.03
+O  2	3728.81
+H  1	3770.63
+H  1	3797.89
+He 1	3819.61
+H  1	3835.38
+He 1	3867.48
+Ne 3	3868.76
+H  1	3889.05
+Ne 3	3967.47
+H  1	3970.07
+He 1	4026.2
+S  2	4068.60
+S  2	4076.35
+H  1	4101.73
+Fe 5	4227.19
+H  1	4340.46
+O  3	4363.21
+He 1	4471.49
+He 2	4685.64
+Ne 4	4724.17
+Ar 4	4711.26
+Ar 4	4740.12
+H  1	4861.33
+He 1	4921.93
+O  3	4958.91
+O  3	5006.84
+He 1	5015.68
+N  1	5197.9
+N  1	5200.26
+Cl 3	5517.71
+Cl 3	5537.87
+O  1	5577.34
+N  2	5754.61
+He 1	5875.64
+O  1	6300.
+S  3	6312.06
+O  1	6363.78
+Fe10  6374.53A  #   total [Fe X] 6375
+H  1	6562.81
+N  2	6583.45
+He 1	6678.15
+S  2	6716.44
+S  2	6730.82
+Ar 5	7005.83
+Ar 3	7135.79
+He 1	7281.35
+O  2	7318.92
+O  2	7319.99
+O  2	7329.67
+O  2	7330.73
+Ar 4	7332.15
+Ar 3	7751.11
+S  3	9068.62
+S  3	9530.62
+# >>chng 17 may 25, wl from 9545.99 to 9545.93A, up Rydberg constant
+# >>chng 20 aug 22, wl from 9545.93A to 9545.97A, switched from computed to tabulated energies for H and He isoseq
+# >>chng 21 apr 08, wl from 9545.97A to 9545.95A, up 1-e energies to np
+# >>chng 21 aug 18, wl from 9545.95A to 9545.97A, revert to PvH energies for H
+h  1     9545.97A
+# >>chng 13 jul 30, wl from 10829.9 to 1.08303m, increased wl precision to 6 sig. fig.
+## >>chng 18 feb 20, updated spectral label from "He 1" 1.08303m to "Blnd" 1.08331m, update He-like triplet labels and wl
+# >>chng 18 mar 06, wl from 1.08331m to 1.08302m, adjust multiplet Blend WL for refraction index
+Blnd     1.08302m # all three lines within multiplet
+#
+# hydrogen Paschen series
+#
+# >>chng 17 may 25, wl from 1.87511m to 1.87510m, up Rydberg constant
+h  1     1.87510m  #   total H Paschen-alpha
+# >>chng 17 may 25, wl from 1.28181m to 1.28180m, up Rydberg constant
+# >>chng 20 aug 22, wl from 1.28180m to 1.28181m, switched from computed to tabulated energies for H and He isoseq
+H  1     1.28181m
+# >>chng 17 may 25, wl from 1.09381m to 1.09380m, up Rydberg constant
+# >>chng 20 aug 22, wl from 1.09380m to 1.09381m, switched from computed to tabulated energies for H and He isoseq
+H  1     1.09381m
+# >>chng 17 may 25, wl from 1.00494m to 1.00493m, up Rydberg constant
+# >>chng 20 aug 22, wl from 1.00493m to 1.00494m, switched from computed to tabulated energies for H and He isoseq
+# >>chng 21 apr 08, wl from 1.00494m to 1.00493m, up 1-e energies to np
+# >>chng 21 aug 18, wl from 1.00493m to 1.00494m, revert to PvH energies for H
+H  1     1.00494m
+#
+# Brackett series
+#
+# >>chng 20 aug 22, wl from 4.05113m to 4.05115m, switched from computed to tabulated energies for H and He isoseq
+# >>chng 21 mar 16, wl from 4.05115m to 4.05116m, update NIST energies
+# >>chng 21 apr 08, wl from 4.05116m to 4.05115m, up 1-e energies to np
+H  1     4.05115m
+# >>chng 17 may 25, wl from 2.62515m to 2.62513m, up Rydberg constant
+# >>chng 20 aug 22, wl from 2.62513m to 2.62515m, switched from computed to tabulated energies for H and He isoseq
+# >>chng 21 apr 08, wl from 2.62515m to 2.62514m, up 1-e energies to np
+# >>chng 21 aug 18, wl from 2.62514m to 2.62515m, revert to PvH energies for H
+H  1     2.62515m
+# >>chng 17 may 25, wl from 2.16553m to 2.16551m, up Rydberg constant
+# >>chng 20 aug 22, wl from 2.16551m to 2.16553m, switched from computed to tabulated energies for H and He isoseq
+# >>chng 21 apr 08, wl from 2.16553m to 2.16552m, up 1-e energies to np
+# >>chng 21 aug 18, wl from 2.16552m to 2.16553m, revert to PvH energies for H
+H  1     2.16553m # Brackett gamma
+# >>chng 17 may 25, wl from 1.94456m to 1.94454m, up Rydberg constant
+# >>chng 20 aug 22, wl from 1.94454m to 1.94456m, switched from computed to tabulated energies for H and He isoseq
+# >>chng 21 apr 08, wl from 1.94456m to 1.94455m, up 1-e energies to np
+# >>chng 21 aug 18, wl from 1.94455m to 1.94456m, revert to PvH energies for H
+H  1     1.94456m
+#
+# IR and coronal lines
+#
+c  2  157.636m
+# >>chng 22 jul 09, wl from 121.767m to 121.769m, upgrade to Chianti v10
+n  2  121.769m
+# >>chng 22 jul 09, wl from 205.244m to 205.283m, upgrade to Chianti v10
+n  2  205.283m
+n  3  57.3238m
+o  1     63.1679m
+o  1     145.495m
+o  3     51.8004m
+o  3     88.3323m
+# >>chng 22 jul 09, wl from 25.8832m to 25.8863m, upgrade to Chianti v10
+o  4     25.8863m
+ne 2  12.8101m
+ne 3  15.5509m
+ne 3  36.0036m
+# >>chng 22 jul 09, wl from 14.3228m to 14.3178m, upgrade to Chianti v10
+ne 5  14.3178m
+# >>chng 22 jul 09, wl from 24.2065m to 24.3109m, upgrade to Chianti v10
+ne 5  24.3109m
+# >>chng 22 jul 09, wl from 7.64318m to 7.65019m, upgrade to Chianti v10
+ne 6  7.65019m
+# >>chng 22 jul 09, wl from 7.31706m to 7.31570m, upgrade to Chianti v10
+Na 3  7.31570m
+# >>chng 22 jul 09, wl from 9.03098m to 9.03096m, upgrade to Chianti v10
+Na 4  9.03096m
+Na 4  21.3162m
+# >>chng 22 jul 09, wl from 14.3228m to 14.3925m, upgrade to Chianti v10
+Na 6  14.3925m
+# >>chng 22 jul 09, wl from 8.61836m to 8.60825m, upgrade to Chianti v10
+Na 6  8.60825m
+# >>chng 22 jul 09, wl from 4.48712m to 4.48711m, upgrade to Chianti v10
+mg 4   4.48711m
+mg 5   5.60700m
+mg 5   13.5464m
+# >>chng 22 jul 09, wl from 5.50177m to 5.49270m, upgrade to Chianti v10
+mg 7   5.49270m
+# >>chng 22 jul 09, wl from 9.00655m to 9.03094m, upgrade to Chianti v10
+mg 7   9.03094m
+# >>chng 22 jul 09, wl from 3.02765m to 3.02764m, upgrade to Chianti v10
+mg 8   3.02764m
+Al 5  2.90450m
+Al 6  3.65932m
+Al 6  9.11329m
+# >>chng 22 jul 09, wl from 5.82933m to 5.84641m, upgrade to Chianti v10
+Al 8  5.84641m
+# >>chng 22 jul 09, wl from 3.69722m to 3.69719m, upgrade to Chianti v10
+Al 8  3.69719m
+si 2  34.8046m
+si 6  1.96247m
+si 7  2.48071m
+si 7  6.51288m
+si 9  3.92820m
+si 9  2.58394m
+si10  1.43008m
+S  3     18.7078m
+S  3     33.4704m
+s  4  10.5076m
+# >>chng 22 jul 09, wl from 9914A to 9913.98A, upgrade to Chianti v10
+S  8     9913.98A
+s  9     1.25201m
+s  9     3.75414m
+# >>chng 22 jul 09, wl from 1.91960m to 1.91958m, upgrade to Chianti v10
+s 11     1.91958m
+# >>chng 22 jul 09, wl from 1.39238m to 1.39232m, upgrade to Chianti v10
+s 11     1.39232m
+Ar 2  6.98337m
+Ar 3  8.98898m
+Ar 3  21.8253m
+Ar 5  7.89971m
+Ar 5  13.0985m
+Ar 6  4.52800m
+# >>chng 22 jul 09, wl from 5534.02A to 5534.01A, upgrade to Chianti v10
+Ar10     5534.01A
+Ar11     2.59535m
+Ca 4  3.20610m
+Ca 5     4.15739m
+Ca 5     11.4792m
+Ca 8     2.32117m
+Sc 5     2.31119m
+Ti 6     1.71509m
+V  7     1.30376m
+# >>chng 22 jul 09, wl from 1.01065m to 1.01064m, upgrade to Chianti v10
+Cr 8     1.01064m
+# >>chng 22 jul 09, wl from 7968.49 to 7968.48A, upgrade to Chianti v10
+Mn 9     7968.48A
+Ni12     4230.90
+#
+O  3     1660.81
+O  3     1666.15
+O  5  1218.34
+si 3  1892.03
+BLND  2335 # total Si II intensity, all lines in multiplet
+# end region line list
+
+
